@@ -87,8 +87,4 @@ Through this project, I learned:
 * How to combine different character types to generate passwords
 
 # Author
-
 **Muskan Tamboli**
-
-AI & Data Science Student
-AISSMS Institute of Information Technology, Pune
