@@ -62,8 +62,11 @@ a7@Kp2#Lm9Qx
 
 # Project Structure
 Password-Generator/
+
 │
+
 ├── password_generator.py
+
 └── README.md
 
 # Learning Outcomes
