@@ -49,30 +49,22 @@ Make sure Python is installed on your system.
 
 Run the following command:
 
-```bash
 python password_generator.py
-```
 
 Then enter the required password length when prompted.
 
 # Sample Output
-
-```text
 ----- Password Generator -----
 Enter password length: 12
 
 Generated Password:
 a7@Kp2#Lm9Qx
-```
 
 # Project Structure
-
-```text
 Password-Generator/
 │
 ├── password_generator.py
 └── README.md
-```
 
 # Learning Outcomes
 
